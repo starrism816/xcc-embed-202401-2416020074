@@ -1,0 +1,27 @@
+--cpu=Cortex-M4.fp.sp
+"tim_pwm_lab\startup_stm32f407xx.o"
+"tim_pwm_lab\main.o"
+"tim_pwm_lab\gpio.o"
+"tim_pwm_lab\tim.o"
+"tim_pwm_lab\stm32f4xx_it.o"
+"tim_pwm_lab\stm32f4xx_hal_msp.o"
+"tim_pwm_lab\stm32f4xx_hal_tim.o"
+"tim_pwm_lab\stm32f4xx_hal_tim_ex.o"
+"tim_pwm_lab\stm32f4xx_hal_rcc.o"
+"tim_pwm_lab\stm32f4xx_hal_rcc_ex.o"
+"tim_pwm_lab\stm32f4xx_hal_flash.o"
+"tim_pwm_lab\stm32f4xx_hal_flash_ex.o"
+"tim_pwm_lab\stm32f4xx_hal_flash_ramfunc.o"
+"tim_pwm_lab\stm32f4xx_hal_gpio.o"
+"tim_pwm_lab\stm32f4xx_hal_dma_ex.o"
+"tim_pwm_lab\stm32f4xx_hal_dma.o"
+"tim_pwm_lab\stm32f4xx_hal_pwr.o"
+"tim_pwm_lab\stm32f4xx_hal_pwr_ex.o"
+"tim_pwm_lab\stm32f4xx_hal_cortex.o"
+"tim_pwm_lab\stm32f4xx_hal.o"
+"tim_pwm_lab\stm32f4xx_hal_exti.o"
+"tim_pwm_lab\system_stm32f4xx.o"
+--strict --scatter "TIM_PWM_Lab\TIM_PWM_Lab.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "TIM_PWM_Lab.map" -o TIM_PWM_Lab\TIM_PWM_Lab.axf
