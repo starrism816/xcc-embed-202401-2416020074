@@ -1,0 +1,21 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Keil5\Core\ARM\ARMCC\Bin'
+Build target 'UartDhtLab'
+compiling main.c...
+../Core/Src/main.c(130): warning:  #177-D: function "rolling_demo"  was declared but never referenced
+  static void rolling_demo(void)
+../Core/Src/main.c(149): warning:  #177-D: function "lcd_id_and_madctl_test"  was declared but never referenced
+  static void lcd_id_and_madctl_test(void)
+../Core/Src/main.c(260): warning:  #177-D: variable "gH"  was declared but never referenced
+  static const uint8_t gH[7]    = {0x11,0x11,0x11,0x1F,0x11,0x11,0x11};
+../Core/Src/main.c(261): warning:  #177-D: variable "gI"  was declared but never referenced
+  static const uint8_t gI[7]    = {0x1F,0x04,0x04,0x04,0x04,0x04,0x1F};
+../Core/Src/main.c(262): warning:  #177-D: variable "gBang"  was declared but never referenced
+  static const uint8_t gBang[7] = {0x04,0x04,0x04,0x04,0x04,0x00,0x04};
+../Core/Src/main.c(266): warning:  #177-D: function "glyph"  was declared but never referenced
+  static void glyph(uint16_t x, uint16_t y, const uint8_t rows[7])
+../Core/Src/main.c: 6 warnings, 0 errors
+linking...
+Program Size: Code=11872 RO-data=1256 RW-data=124 ZI-data=2156  
+FromELF: creating hex file...
+"UartDhtLab\UartDhtLab.axf" - 0 Error(s), 6 Warning(s).
+Build Time Elapsed:  00:00:03
